@@ -1,4 +1,7 @@
 - [Home](https://github.com/DamianSwanAAJHS2/sillylittle.selfhost/wiki)
+
+***
+
 - [Getting Started](https://github.com/DamianSwanAAJHS2/sillylittle.selfhost/wiki/Getting-Started)
 - [Tools Used](https://github.com/DamianSwanAAJHS2/sillylittle.selfhost/wiki/Tools-Used)
 - [Making Accounts](https://github.com/DamianSwanAAJHS2/sillylittle.selfhost/wiki/Making-Accounts)
