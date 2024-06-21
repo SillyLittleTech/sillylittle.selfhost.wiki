@@ -1,5 +1,7 @@
 # Silly Little Files
 
+ℹ️ | This documentation is for setting up https://sillylittle.tech/ on your own domain/setup, visit the URL for the publically hosted version.
+
 📒 This requires you to be able to install Private Networks on a Chromebook, most documentation cannot be translated to other OSs. If you are looking for the PROX tool check it out [here](/setup/acprox).
 
 Silly Little Files (not to be confused with the project name) is the documentation for importing files made from **Proton** into **Chromebooks**
