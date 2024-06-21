@@ -9,7 +9,8 @@ Beginning
 ***
 Setup
 - [Silly Little Files](https://github.com/DamianSwanAAJHS2/sillylittle.selfhost/wiki/Silly-Little-Files)
-- [Silly Little App](https://github.com/DamianSwanAAJHS2/sillylittle.selfhost/wiki/Silly-Little-App-ACPROX)
+- [ACPROX](https://github.com/DamianSwanAAJHS2/sillylittle.selfhost/wiki/ACPROX)
+- [EZPROX](https://github.com/DamianSwanAAJHS2/sillylittle.selfhost/wiki/EZPROX)
 - [Github Education](https://github.com/DamianSwanAAJHS2/sillylittle.selfhost/wiki/Github-Education)
 
 ***
