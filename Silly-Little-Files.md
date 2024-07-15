@@ -2,13 +2,13 @@
 
 ℹ️ | This documentation is for setting up https://sillylittle.tech/ on your own domain/setup, visit the URL for the publically hosted version.
 
-📒 This requires you to be able to install Private Networks on a Chromebook, most documentation cannot be translated to other OSs. If you are looking for the PROX tool check it out [here](/setup/acprox).
+📒 This requires you to be able to install Private Networks on a Chromebook, most documentation cannot be translated to other OSs. If you are looking for the PROX tool check it out [here](/dswan36/sillylittle.selfhost/wiki/ACPROX).
 
 Silly Little Files (not to be confused with the project name) is the documentation for importing files made from **Proton** into **Chromebooks**
 If you have gotten Github Pro this will be easier to setup with Firebase.
 
 Once you have made your Firebase Project, make a new Github repo for the project.
-Make your repo by forking [SLF](https://github.com/DamianSwanAAJHS2/SillyLittleFiles/tree/main)
+Make your repo by forking [SLF](/dswan36/SillyLittleFiles/tree/main)
 Click the
 
 Code
@@ -27,9 +27,9 @@ Once you have that done, go ahead and run `firebase deploy` and see the result w
 
 Note, you can setup custom domains in your project settings, or skip the custom domain step altogether
 
-Check out the [Production](https://github.com/DamianSwanAAJHS2/SillyLittleFiles/blob/main/.github/workflows/deploy-prod.yml) & [Preview](https://github.com/DamianSwanAAJHS2/SillyLittleFiles/blob/main/.github/workflows/deploy-preview.yml) files in [SLF](https://github.com/DamianSwanAAJHS2/SillyLittleFiles/tree/main) to use as an example for setting up your actions.
+Check out the [Production](/dswan36/SillyLittleFiles/blob/main/.github/workflows/deploy-prod.yml) & [Preview](/dswan36/SillyLittleFiles/blob/main/.github/workflows/deploy-preview.yml) files in [SLF](https://github.com/DamianSwanAAJHS2/SillyLittleFiles/tree/main) to use as an example for setting up your actions.
 Make sure to edit the `projectId` value!
-You will also need to add a repository secret in your settings with your service account ID. You can read about getting that [here](https://github.com/FirebaseExtended/action-hosting-deploy/blob/main/docs/service-account.md)
+You will also need to add a repository secret in your settings with your service account ID. You can read about getting that [here](/FirebaseExtended/action-hosting-deploy/blob/main/docs/service-account.md)
 
 After all this, each time you push or modify something in the repo, it should update in the deployment.
 
