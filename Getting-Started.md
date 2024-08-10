@@ -1,4 +1,6 @@
 # Getting Started
+> [!NOTE]
+> This page dosen't match the quality precedent of other pages, and is in need of cleanup
 Getting started with setting up these tools takes a bit of getting used to, but once you get it down It's easy
 
 If you are looking to just use the tools, there will be a brief summary under the setup section, however this site is mostly for self hosting!
