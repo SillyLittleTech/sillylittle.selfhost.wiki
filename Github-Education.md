@@ -1,6 +1,10 @@
 # Github Education
 
-[Github Education](https://education.github.com/) may require you to verify via school ID, which may be a privacy violation to some. 
+> [!NOTE]
+> This page dosen't match the quality precedent of other pages, and is in need of
+
+> [!TIP]
+> [Github Education](https://education.github.com/) may require you to verify via school ID, which may be a privacy violation to some. 
 
 
 [Github Education](https://education.github.com/) is a program that is run by Github that allows students to get free benifits.
@@ -11,4 +15,5 @@ And then. Some providers offer free domainnames! The best provider IMHO is [.tec
 
 With this combination of tools you can superpower your access and allow free speech anywhere you are. (I trust you not to use for evil)
 
-Students! Make sure to renew your [Github Education](https://education.github.com/) each year to retain benifits. You can do this on [this page](https://education.github.com/discount_requests/application)
+> [!IMPORTANT]
+> Students! Make sure to renew your [Github Education](https://education.github.com/) each year to retain benifits. You can do this on [this page](https://education.github.com/discount_requests/application)
