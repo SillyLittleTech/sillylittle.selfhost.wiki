@@ -1,4 +1,6 @@
 # Making Accounts Needed
+> [!NOTE]
+> This page dosen't match the quality precedent of other pages, and is in need of cleanup
 The first thing you would probally need is a [Github](https://github.com) account, so you can store the code!
 
 
