@@ -1,4 +1,6 @@
 # Tools We'll be using
+> [!NOTE]
+> This page dosen't match the quality precedent of other pages, and is in need of cleanup
 For these projects there are two main tools (excluding Github) used
 ## Firebase!
 1. Because it's free with a Google Account (and some accounts still let you access it)
