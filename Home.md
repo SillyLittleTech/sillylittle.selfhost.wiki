@@ -1,6 +1,6 @@
 # Self Hosting the SLF Prox & Documentation
 
-### Host SLF Chromebook Private Network Documentation & PROX Config
+### Host SLF Tool Suite
 
 Documentation on how to setup a Chromebook Private Network
 Great tools like File Creator & JSON Editor
@@ -9,9 +9,9 @@ Explanation of how to set everything up and get it running for yourself!
 
 - Silly Little Files Easy to understand documentation for setting up a private network. 
 
-- Silly Little Tools Tools to help you get started like File Creator and Edit JSON 
+- Silly Little Tools to help you get started like File Creator and Edit JSON 
 
-- Silly Little App PROX Setup for Quick access to a privatized network 
+- Go tool Setup for Quick access to a privatized network 
 
 - Easy Code Simple and working code, to hopefully make it less complicated to understand for the average end user 
 
