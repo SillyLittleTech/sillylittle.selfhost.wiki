@@ -1,13 +1,13 @@
 # ACPROX
-[ACPROX](https://github.com/DamianSwanAAJHS2/acprox) Is a PROX website using Ultraviolet. 
+[ACPROX](https://github.com/kiyarose/acprox) Is a PROX website using Ultraviolet. 
 > [!NOTE]
-> This documentation is for setting up https://go.sillylittle.tech/ on your own domain/setup, visit the URL for the publically hosted version.
+> This documentation is for setting up https://go2.sillylittle.tech/ on your own domain/setup, visit the URL for the publically hosted version.
 The tool provides access to some pre-made shortcuts, and the ability to prox into websites.
 It's URLs are encoded to prevent snooping eyes!
 
 It's easy to setup and can be done with less work and is easier to use than a full Private Network, but will have more overhead.
 
-First Clone it with [this link](https://vercel.com/new/git/external?repository-url=https://github.com/DamianSwanAAJHS2/acprox) to your Vercel account!
+First Clone it with [this link](https://vercel.com/new/git/external?repository-url=https://github.com/kiyarose/acprox) to your Vercel account!
 
 Vercel will help you make a new repo and deploy it..... and that should be it.
 
